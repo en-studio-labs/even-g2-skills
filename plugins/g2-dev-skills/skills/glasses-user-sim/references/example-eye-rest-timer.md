@@ -32,7 +32,7 @@ The basic flow (reminder → press → rest → done, postpone, pause) worked wi
 
 1. **Nothing tells the wearer that the plugin is closed.** Jake uses other G2 plugins all day. While he does, no reminders come, and neither the lens nor the phone page says so. Screen cues [observed]; the real behavior [hardware-only].
 2. **The trial panel showed the plan and the end date, but not the price, the automatic charge or a way to cancel.** On the last night of the trial Jake could not find "how much, when, and where do I turn it off" in 30 seconds. [observed]
-3. **A hint reading "Double press: exit" was always on screen.** Jeongho wanted to dismiss the guide, thought "exit will do it" and double pressed. The plugin closed and he did not know. [observed]
+3. **A hint reading "Double tap: exit" was always on screen.** Jeongho wanted to dismiss the guide, thought "exit will do it" and double pressed. The plugin closed and he did not know. [observed]
 4. **Starting the trial took about four app switches.** The first lens screen said only "Sign in on your phone", and the trial address was plain text to copy into another browser. Jeongho has no account and was stuck at "sign in". [observed]
 
 Later builds fixed the first three: the lens now says how long the plugin was closed and that no reminders came, the trial panel states the price, the automatic charge and where to cancel, and the exit hint says that closing stops reminders. The fourth is only partly fixable, because the plugin's web view cannot open links.

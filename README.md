@@ -29,7 +29,7 @@ Then ask in plain words, in your plugin's folder:
 
 ## Why a simulated user
 
-An expert review checks your plugin against rules. A simulated user checks what a person does when they glance at the lens for one second in the middle of a meeting. On our plugin, two expert reviews had been done and their findings fixed. The first simulated run still found four more problems that would have cost us users, such as a permanent "Double press: exit" hint that a first-time user pressed to dismiss a guide, closing the plugin without knowing it. The full example is in [`references/example-eye-rest-timer.md`](plugins/g2-dev-skills/skills/glasses-user-sim/references/example-eye-rest-timer.md).
+An expert review checks your plugin against rules. A simulated user checks what a person does when they glance at the lens for one second in the middle of a meeting. On our plugin, two expert reviews had been done and their findings fixed. The first simulated run still found four more problems that would have cost us users, such as a permanent "Double tap: exit" hint that a first-time user followed to dismiss a guide, closing the plugin without knowing it. The full example is in [`references/example-eye-rest-timer.md`](plugins/g2-dev-skills/skills/glasses-user-sim/references/example-eye-rest-timer.md).
 
 It has limits, and the skill is built around them. A simulated user is too clever and too patient, so the skill makes it read only the first line, act in a hurry and forget the code. The simulator cannot show a locked phone, the wear sensor or real brightness, so those findings are labelled hardware-only instead of being guessed. It does not replace a test on real glasses.
 
