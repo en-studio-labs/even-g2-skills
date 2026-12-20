@@ -1,0 +1,19 @@
+{
+  "name": "en-studio-g2",
+  "owner": {
+    "name": "EN Studio"
+  },
+  "metadata": {
+    "description": "Claude Code skills for building Even G2 smart-glasses plugins, by EN Studio.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "g2-dev-skills",
+      "version": "0.1.0",
+      "description": "Skills for people building Even G2 smart-glasses plugins. First skill: glasses-user-sim, a simulated-user test that finds what would make real wearers quit.",
+      "source": "./plugins/g2-dev-skills",
+      "category": "development"
+    }
+  ]
+}

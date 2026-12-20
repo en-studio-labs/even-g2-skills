@@ -1,0 +1,11 @@
+{
+  "name": "g2-dev-skills",
+  "version": "0.1.0",
+  "description": "Skills for people building Even G2 smart-glasses plugins. First skill: glasses-user-sim, a simulated-user test that finds what would make real wearers quit.",
+  "author": {
+    "name": "EN Studio",
+    "url": "https://en-studio-labs.github.io"
+  },
+  "repository": "https://github.com/en-studio-labs/even-g2-skills",
+  "license": "MIT"
+}
