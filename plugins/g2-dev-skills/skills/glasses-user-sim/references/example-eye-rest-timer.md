@@ -35,6 +35,8 @@ The basic flow (reminder → press → rest → done, postpone, pause) worked wi
 3. **A hint reading "Double press: exit" was always on screen.** Jeongho wanted to dismiss the guide, thought "exit will do it" and double pressed. The plugin closed and he did not know. [observed]
 4. **Starting the trial took about four app switches.** The first lens screen said only "Sign in on your phone", and the trial address was plain text to copy into another browser. Jeongho has no account and was stuck at "sign in". [observed]
 
+Later builds fixed the first three: the lens now says how long the plugin was closed and that no reminders came, the trial panel states the price, the automatic charge and where to cancel, and the exit hint says that closing stops reminders. The fourth is only partly fixable, because the plugin's web view cannot open links.
+
 It also turned up false alarms that came from the simulator rather than the plugin: screens that looked unresponsive because the screenshot was taken too early, and blinking that a single screenshot could not show. Those are now in `simulator-notes.md`.
 
 ## What it could not see
