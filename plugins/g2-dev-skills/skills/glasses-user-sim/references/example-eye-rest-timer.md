@@ -28,7 +28,7 @@ Use it to see the level of detail to aim for. Don't copy the scenes; build your 
 | S13 | Server check fails (offline) | | server unreachable | Are they alarmed? Do they know what to do? |
 
 ## What it found
-The basic flow (reminder → press → rest → done, postpone, pause) worked without trouble. Two expert reviews had passed this build. The run still found four quit risks:
+The basic flow (reminder → press → rest → done, postpone, pause) worked without trouble. Two expert reviews had already been done on the plugin and their findings fixed. The run still found four more quit risks:
 
 1. **Nothing tells the wearer that the plugin is closed.** Jake uses other G2 plugins all day. While he does, no reminders come, and neither the lens nor the phone page says so. Screen cues [observed]; the real behavior [hardware-only].
 2. **The trial panel showed the plan and the end date, but not the price, the automatic charge or a way to cancel.** On the last night of the trial Jake could not find "how much, when, and where do I turn it off" in 30 seconds. [observed]
@@ -40,4 +40,4 @@ Later builds fixed the first three: the lens now says how long the plugin was cl
 It also turned up false alarms that came from the simulator rather than the plugin: screens that looked unresponsive because the screenshot was taken too early, and blinking that a single screenshot could not show. Those are now in `simulator-notes.md`.
 
 ## What it could not see
-Everything about a locked phone, the wear sensor, real brightness and whether a phone setting reaches the glasses went into the "only real hardware can confirm" list. One of those items turned out to matter a great deal: a later build passed the simulator and three reviews, then froze on real glasses because the glasses reported "not worn" while being worn. That is why the skill now starts by listing the device signals the code trusts.
+Everything about a locked phone, the wear sensor, real brightness and whether a phone setting reaches the glasses went into the "only real hardware can confirm" list. One of those items turned out to matter a great deal: a later build passed the simulator and every review we ran, then froze on real glasses because the glasses reported "not worn" while being worn. That is why the skill now starts by listing the device signals the code trusts.

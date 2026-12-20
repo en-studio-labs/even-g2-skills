@@ -7,7 +7,7 @@ description: Simulated-user test for an Even G2 smart-glasses plugin. Plays conc
 
 Act out real Even G2 wearers using the developer's plugin during an ordinary day, and find where they get stuck, get annoyed or give up.
 
-An expert review (a design critique, Even's design guidelines) asks "does this follow the rules?". This test asks "what does this person actually do in this situation?". Neither replaces the other. On the plugin this skill was first written for, two expert reviews had already passed when this test found four problems that would have made people quit. See `references/example-eye-rest-timer.md` for what a run looks like.
+An expert review (a design critique, Even's design guidelines) asks "does this follow the rules?". This test asks "what does this person actually do in this situation?". Neither replaces the other. On the plugin this skill was first written for, two expert reviews had been done and their findings fixed, and this test still found four more problems that would have made people quit. See `references/example-eye-rest-timer.md` for what a run looks like.
 
 ## Start by accepting the limits
 
@@ -26,7 +26,7 @@ A user played by an AI is **too clever and too patient**. It reads every word, a
 
 ## Guard against the simulator-to-hardware gap first
 
-The simulator sends no wear-detection signal and has no Bluetooth delay. A build of ours passed the simulator and three reviews, then froze on real glasses because the glasses reported "not worn" while being worn. Before running scenes:
+The simulator sends no wear-detection signal and has no Bluetooth delay. A build of ours passed the simulator and every review we ran, then froze on real glasses because the glasses reported "not worn" while being worn. Before running scenes:
 
 1. **List the device signals the code trusts.** Search the plugin for `onDeviceStatusChanged`, `isWearing`, `batteryLevel`, connection state, foreground/background events, background-state hooks (`setBackgroundState`, `onBackgroundRestore`), and the results of `createStartUpPageContainer` / `rebuildPageContainer` / `getLocalStorage` / `setLocalStorage`. A name with no hits is "not used"; write that and move on. Reading code is allowed here because this step is you as the tester, not the persona.
 2. **For each signal, ask three questions:** what happens when it never arrives, when it is wrong, and when it flips quickly? Write one table row per signal (signal | never arrives | wrong | flips quickly), each cell "tested (file)", "untested" or "n/a". If the plugin has tests that drive its real entry file against a fake bridge, read their titles first; run them when they finish in about a minute, otherwise fill the table from the titles. If it has no such tests, say so and name the untested signals.
